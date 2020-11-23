@@ -1,0 +1,1 @@
+This new version of Mark&Go supports rubric creation over moodle. While we are preparing a good documentation for Mark&Go, please check a [small video](https://www.youtube.com/watch?v=4ZPBlIibqzw&feature=youtu.be) to learn how to use Mark&Go to assess students' assignments.
