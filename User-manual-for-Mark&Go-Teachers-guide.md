@@ -3,7 +3,7 @@ This new version of Mark&Go supports rubric creation over moodle. While we are p
 # Automatic annotated file submission to moodle feedback
 Now it is possible to enable the option to let Mark&Go create and submit an annotated version of the file you are marking (an HTML file including student assignment text and annotations and comments you made).
 
-Open this file as an example of what your students will receive.
+Download (right click -> save link as) [this file](https://github.com/onekin/WacLine/wiki/resources/MarkLetExampleFile.html) and open in your browser as an example of what your students will receive.
 
 It will be uploaded in Moodle everytime you make a comment or mark student's assignment using the rubric-based sidebar. This option is available for students assignments if they are plain-text-like files (.java, .txt, .xml, etc.). It won't work for PDF documents due to the following issue https://github.com/onekin/WacLine/issues/63 that makes PDF file generation for too long and technically will overload Moodle with highly-frequent file submissions.
 
