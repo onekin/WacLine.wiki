@@ -1,3 +1,10 @@
+# Source folder synchronising bug
+This bug usually occurs when you want to update the family model (*.ccfm) using the "Connector for source code management" in Pure::variants.
+![image](https://user-images.githubusercontent.com/6429012/109964339-d5bda100-7ced-11eb-9b5a-10e51efc95ef.png)
+it usually happens when we switch from operating system of the last update (e.g.: developer 1 updates using Windows, and developer 2 later updates the ccfm using MacOSX). To solve this, it is necessary to open the .ccfm file in a text editor, and remove the last path used (try to search for "RELATIVE_PATH"):
+![image](https://user-images.githubusercontent.com/6429012/109964678-45339080-7cee-11eb-8339-56e420631039.png)
+After removing the highlighted path, try again to set the source input and it should work as expected.
+
 # Eclipse pure variants workspace is in used, cannot be opened
 Occurs when eclipse pure variants is closed unexpectedly.
 ![image](https://user-images.githubusercontent.com/6429012/89406023-c5742200-d71c-11ea-8067-e3ff5f25d104.png)
