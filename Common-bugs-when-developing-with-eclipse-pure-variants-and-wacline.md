@@ -34,3 +34,16 @@ There should appear the following error:
 `sudo mkdir -p /opt/local/lib`
 
 `sudo ln -s /usr/local/opt/ncurses/lib/libncurses.6.dylib /opt/local/lib/libncurses.6.dylib`
+
+# Error related to node-sass and gyp
+After running npm install, sometimes this could happen (especially after an update in MacOSX or if gcc or similar compiler is not installed in Windows).
+![image](https://user-images.githubusercontent.com/6429012/119454784-3252ba00-bd39-11eb-807d-c0e61e92f0fe.png)
+![image](https://user-images.githubusercontent.com/6429012/119455247-b4db7980-bd39-11eb-95ce-12a1c87293cd.png)
+How to solve:
+* In MacOSX:
+    * Install [xcode](https://apps.apple.com/es/app/xcode/id497799835?mt=12) if not installed from the app store
+    * Execute `xcode-select --install`
+    * If it shows the following error is that you have to update your MacOSX to the latest version
+![image](https://user-images.githubusercontent.com/6429012/119522297-22a89500-bd7c-11eb-9141-9dfe0c36bdff.png)
+    * Run `softwareupdate --install -a` and restart computer
+    * Re-run `xcode-select --install`
