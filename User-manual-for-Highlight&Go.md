@@ -44,7 +44,7 @@ Features
 -   Supports auditability of data extraction and checking activities through some views in Google Sheet
 -   (Soon) Will support generation of some charts and visualizations used to report SLR and MS
 
-See changes in latest major release here: https://github.com/onekin/WacLine/releases/tag/HighlightAndGo-v0.3.0
+See changes with screenshots in latest major release here: https://github.com/onekin/WacLine/releases/tag/HighlightAndGo-v0.3.0
 
 How to use
 ----------
