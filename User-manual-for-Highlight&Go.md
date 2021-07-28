@@ -45,6 +45,7 @@ Features
 -   (Soon) Will support generation of some charts and visualizations used to report SLR and MS
 
 See changes with screenshots in latest major release here: https://github.com/onekin/WacLine/releases/tag/HighlightAndGo-v0.3.0
+Small starting guide can be found here: https://docs.google.com/presentation/d/1yiJLCSbYuixLXzK7cMTlnrRtdub9aXDx3LLc6TZYloY/edit#slide=id.p
 
 How to use
 ----------
