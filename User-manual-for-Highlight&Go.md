@@ -46,12 +46,11 @@ Features
 
 See changes with screenshots in latest major release here: https://github.com/onekin/WacLine/releases/tag/HighlightAndGo-v0.3.0
 
-Small starting guide can be found here: https://docs.google.com/presentation/d/1yiJLCSbYuixLXzK7cMTlnrRtdub9aXDx3LLc6TZYloY/edit#slide=id.p
-
 How to use
 ----------
 
-See this video to learn how to use Highlight&Go: https://www.youtube.com/watch?v=OIQputVTfvE&feature=emb_logo
+Small starting guide can be found here: https://docs.google.com/presentation/d/1yiJLCSbYuixLXzK7cMTlnrRtdub9aXDx3LLc6TZYloY/edit#slide=id.p
+This video explains what is Highlight&Go and what for can be used: https://www.youtube.com/watch?v=OIQputVTfvE&feature=emb_logo
 
 ### Requirements
 
