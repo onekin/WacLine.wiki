@@ -1,1 +1,3 @@
 TODO
+
+This extension collects data using Google Tag Manager and Google Analytics. This data is anonymous and only collect behaviour data such as clicks, scrolls,...
