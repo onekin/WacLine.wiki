@@ -15,7 +15,7 @@ How to solve:
 
 More info: http://are-you-ready.de/blog/2016/09/21/eclipse-workspace-in-use/#:~:text=Most%20of%20the%20time%20the,lock%20file%20in%20the%20hidden%20.
 
-# When opening project in eclipse over MacOSX, the interface stops responding
+# When opening the project in eclipse or trying to generate a product in MacOSX, the interface stops responding
 It occurs when you open any pure::variants based file, because variantsd (the process that checks the pure::variants license and some others) is running using 100% of CPU and it is not responding.
 ![image](https://user-images.githubusercontent.com/6429012/92691086-52288600-f342-11ea-8575-888a764a1107.png)
 
