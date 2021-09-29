@@ -6,4 +6,4 @@ Collected data includes data related with the interaction done in Highlight&Go's
 
 The extension won't collect any information if you have disabled javascript or you have enabled any ad blocker (e.g.: [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=en), [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)) or any privacy related extension (e.g.: [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en)) on websites you are using Highlight&Go. Please, if you want to let us to collect data to help us in our research purposes or improve user experience of the tool, disable these extensions (at least in Digital Libraries or website domains where you are using Highlight&Go).
 
-You can see our privacy policy for more information.
+You can see our [privacy policy](https://highlightandgo.haritzmedina.com/privacy.html) for more information.
