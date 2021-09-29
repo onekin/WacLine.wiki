@@ -1,4 +1,4 @@
-This extension collects data using Google Tag Manager and Google Analytics which is stored in Google's servers. Data captured via Highlight&Go is non Personally Identifiable Information.
+This extension collects data using [Google Tag Manager](https://tagmanager.google.com/) and [Google Analytics](https://analytics.google.com/) which is stored in Google's servers. Data captured via Highlight&Go is non Personally Identifiable Information.
 
 Highlight&Go will only collect data after the user gives the consent in the extension, which preference can be modified at any moment in options page. Highlight&Go will only collect data when the extension is activated (the icon in the top-right is turned in blue), and only for the tabs where the extension is activated. It won't log any other kind of browsing interactions or use of your browser when the extension is disabled.
 
