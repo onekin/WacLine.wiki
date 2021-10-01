@@ -11,3 +11,4 @@ Follow the next link if you are a teacher: https://github.com/onekin/WacLine/wik
 Follow the next link if you are a student: https://github.com/onekin/WacLine/wiki/User-manual-for-Mark&Go---Students-guide
 
 # Review&Go
+There is a video explaining how to use Review&Go: https://www.youtube.com/watch?v=JRSDBBRgYI0
