@@ -48,8 +48,7 @@ Changes with screenshots in latest major release here: https://github.com/onekin
 
 How to use
 ----------
-
-A presentation showing most general functionality of Highlight&Go can be found here: https://docs.google.com/presentation/d/1J0_hYJF7yM38yNtcmiyTY1IRyjBQJjbC88zvqYMirRI/edit?usp=sharing
+A head-start presentation showing most general functionalities of Highlight&Go can be found here: https://docs.google.com/presentation/d/1J0_hYJF7yM38yNtcmiyTY1IRyjBQJjbC88zvqYMirRI/edit?usp=sharing
 
 The rest of this documentation refers to some specificities that maybe you can deal with during use of Highlight&Go or advanced options that you may require to use.
 
