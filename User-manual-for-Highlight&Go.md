@@ -1,15 +1,16 @@
 Table of contents
 -----------
-* [Description](#description)
-* [Stakeholders](#stakeholders)
-* [Features](#features)
-* [How to use](#how-to-use)
-    * [Primary studies definition](#primary-studies-definition)
-      * [PDFs stored in Dropbox](#pdfs-stored-in-dropbox)
+- [Description](#description)
+- [Features](#features)
+- [How to use](#how-to-use)
+  * [Requirements](#requirements)
+  * [Primary studies definition](#primary-studies-definition)
+    + [PDFs stored in Dropbox](#pdfs-stored-in-dropbox)
+  * [Cell layout](#cell-layout)
   * [Mapping](#mapping)
   * [Checking](#checking)
-    * [Conflicts](#conflicts)
-    * [Data validation](#data-validation)
+    + [Conflicts](#conflicts)
+    + [Data validation](#data-validation)
 
 Description
 -----------
@@ -59,7 +60,7 @@ This video explains what is Highlight&Go and what for can be used: https://www.y
 
 Reviewers and checkers must have an account in [Google Sheets](https://www.google.com/sheets/about/) and [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) [synced](https://support.google.com/chrome/answer/185277?co=GENIE.Platform%3DDesktop&hl=en-GB) with your Google account. In the future we want to re-support annotation using [Hypothes.is](https://chrome.google.com/webstore/detail/highlightgo/bihmalipgnlomidlpekdnoohiejppfmo) and local storage.
 
-#### Primary studies definition
+### Primary studies definition
 
 You should access literature using preferably DOIs, but it is possible to access via URLs or local documents. We recommend you to store and share among reviewers a list of DOIs/URLs with papers to be reviewed (e.g.: in a Spreadsheet or Mendeley group) and access documents always from this list.
 
@@ -86,7 +87,7 @@ the time required to define PS and its links for Highlight&Go.
   [defining a list of items]: https://support.google.com/docs/answer/186103
   [a sample google spreadsheet]: https://goo.gl/4riiXz
 
-##### PDFs stored in Dropbox
+#### PDFs stored in Dropbox
 
 Highlight&Go supports PDFs stored in [Dropbox]. Dropbox, by default,
 previews PDFs in its own previewer. It is possible to annotate, but
@@ -106,7 +107,7 @@ requires to be publicly shared:
 4.  This is the link we must add to the spreadsheet for further
     classification.
 
-#### Cell layout
+### Cell layout
 
 Facet columns hold hyperlinks to \"annotation URLs\", i.e. URLs that
 refer to the quotes of the primary studies that sustain the code
