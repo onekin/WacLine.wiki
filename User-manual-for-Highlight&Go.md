@@ -44,12 +44,14 @@ Features
 -   Supports auditability of data extraction and checking activities through some views in Google Sheet
 -   (Soon) Will support generation of some charts and visualizations used to report SLR and MS
 
-A presentation showing how to use Highlight&Go is here: https://docs.google.com/presentation/d/1J0_hYJF7yM38yNtcmiyTY1IRyjBQJjbC88zvqYMirRI/edit?usp=sharing
-
 Changes with screenshots in latest major release here: https://github.com/onekin/WacLine/releases/tag/HighlightAndGo-v0.3.0
 
 How to use
 ----------
+
+A presentation showing most general functionality of Highlight&Go can be found here: https://docs.google.com/presentation/d/1J0_hYJF7yM38yNtcmiyTY1IRyjBQJjbC88zvqYMirRI/edit?usp=sharing
+
+The rest of this documentation refers to some specificities that maybe you can deal with during use of Highlight&Go or advanced options that you may require to use.
 
 Small starting guide can be found here: https://docs.google.com/presentation/d/1yiJLCSbYuixLXzK7cMTlnrRtdub9aXDx3LLc6TZYloY/edit#slide=id.p
 This video explains what is Highlight&Go and what for can be used: https://www.youtube.com/watch?v=OIQputVTfvE&feature=emb_logo
@@ -124,6 +126,8 @@ for that facet in that primary study.
   [`https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?raw=1`]:
     https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?raw=1
   [issue \#8]: https://github.com/haritzmedina/highlightAndGo/issues/8
+
+
 ### Mapping
 
 The mapping is the process where the group of reviewers characterized
