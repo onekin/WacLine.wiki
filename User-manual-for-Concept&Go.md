@@ -1,0 +1,1 @@
+User manual for Concept&Go
