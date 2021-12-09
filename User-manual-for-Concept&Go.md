@@ -1,1 +1,5 @@
-User manual for Concept&Go
+# How to install it
+
+# Requirements
+
+# How to use it
