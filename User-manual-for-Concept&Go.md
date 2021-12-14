@@ -6,6 +6,8 @@
 
 Fig. 2 shows an overview of the Concept&Go purpose. The map construction is carried out with Concept&Go, a Web extension that is used to annotate content of different type of resources. Finally, the results are exported to a well-known mapping editor to visualize and edit them in a map editor.
 
+![Overview of the Concept&Go process](https://user-images.githubusercontent.com/31988855/146032245-31d95969-84e8-4fbf-8b21-b148f529cdea.png)
+
 Concept&Go by itself does not support all the functionality required. It works together with two other applications for completing the whole concept map assessment. On the one hand, Hypothes.is is used as a persistent storage to allow users to save and retrieve created annotations when necessary. It is a widely-used annotation server that requires users to have an account in Hypothes.is to be able to store annotations there. On the other hand, Concept&Go also uses CmapCloud (the cloud service of CmapTools) to depict the concepts and relationships gathered during the map construction to visualize them as a concept map with the annotations that support the trace of the map element.
 
 
