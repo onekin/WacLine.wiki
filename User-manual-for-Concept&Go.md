@@ -1,3 +1,7 @@
+Concept&Go is a web annotation tool aimed at concept mapping. When the reading material (PDF or Web content) is opened in a browser tab,  Concept&Go can be activated with a single click. This causes a sidebar to show up on the left part of the document. This sidebar contains the concepts collected so far (see Fig. 2.1). 
+
+Compared with other Web tools (e.g., Diigo), Concept&Go does not stop at highlighting quotes from text paragraphs but elaborates on the so-gathered quotes to come up with concepts and relationships. From this perspective, Concept&Go is not stand-alone but requires two companions: Hypothes.is as the annotations’ persistent storage, and CmapCloud (the cloud service of CmapTools) to depict the developed concept map with its annotations.
+
 # How to install it
 
 The first step to start using Concept&Go is to install it from the Chrome Web Store. You can search the web extension by its name in the Chrome Web Store or access it from this link: https://chrome.google.com/webstore/detail/conceptgo/oacbaceaekfkgeegdfknnhnjdghaokpa?hl=es
