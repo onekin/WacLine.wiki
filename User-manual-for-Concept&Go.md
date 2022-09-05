@@ -52,19 +52,36 @@ On the other hand, if Concept&Go also uses CmapCloud (the cloud service of CmapT
 # How to use it
 
 The map construction is carried out with Concept&Go, which allows to annotate the content of the different types of resources. Then, the results are exported to Cmap Cloud to visualize and edit them in a map editor.
+
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/188474730-68589f78-40d1-4a15-b7c2-c2ed31573406.png)
+
+
 A concept map assessment is composed of two parts: (a) a concept mapping task, and (b) concept map evaluation. The concept mapping task is defined by those procedures that result in the construction of a concept map representing a student's knowledge. When Concept&Go web browser extension is activated, this tool extends and tailors the web browser interface with the aim of providing additional functionality over the reading resource that must be read by the student.
 Concept&Go is designed for following the Concept Map Construction Method defined by Novak & Gowin. As it is stated in the construction process, the first step is to define the focus question or topic of the new concept map.
-Create the concept map and set the focus question
+
+**Create the concept map and set the focus question**
 If it is the first time that you use Concept&Go, automatically the tool will ask you about the name of the new concept map when you activate it in a browser tab. On the other hand, if you have already used Concept&Go, you can create a new concept map clicking in the arrow displayed next to the concept map name and selecting the option of “Create concept map”.
 
+![Screenshot 2022-09-05 at 16 43 55](https://user-images.githubusercontent.com/31988855/188474856-00ad4891-353f-4066-a1c3-1cf7fe1ecbb4.png)
+
 Figure. UI for establishing the focus question & the Sidebar after creating the concept map's codebook.
+
 Once the topic is defined, the topic concept is established as the root node of the concept map and it will be displayed as a button in the sidebar that will appear on the right side of the web browser. This sidebar contains the concepts in the form of buttons and also the required tools for elaborating the concept map: a button for creating concepts and another for creating relationships.
-Identify concepts
-The next step is to identify and list the most important concepts. When the student identifies a new possible concept during the reading process, he/she has to select the concept in the document she/he reads to understand the problem domain and click the create new concept button. Once the concept is created, an annotation is created over the selected text and also a new button is added in the sidebar in order to annotate more evidence of the concept (Fig. 5).
+
+**Identify concepts**
+
+The next step is to identify and list the most important concepts. When the student identifies a new possible concept during the reading process, he/she has to select the concept in the document she/he reads to understand the problem domain and click the create new concept button. Once the concept is created, an annotation is created over the selected text and also a new button is added in the sidebar in order to annotate more evidence of the concept.
+
+![Screenshot 2022-09-05 at 16 44 44](https://user-images.githubusercontent.com/31988855/188475029-61f87ddb-84e1-4808-9bd9-d0f026528ef6.png)
+
 
 Figure. Annotations over the reading material that support the extracted concepts.
-Create relationships
-The next step is to create the relationships between concepts. Relationships are made up of two concepts that are linked by a linking word. As well as with concepts, users can find concept-link-concept triples propositions in reading materials. These relationships can be found written explicitly, implicitly or in a table form. Therefore, the user has to be able to capture the relationship annotating the linking word in the same way as with concepts. To complete a relationship it is necessary to provide the "from" and "to" concepts together with the linking word.
+
+**Create relationships**
+
+The next step is to create the relationships between concepts. Relationships are made up of two concepts that are linked by a linking word. As well as with concepts, users can find concept-link-concept triples propositions in reading materials. These relationships can be found written explicitly, implicitly or in a table form. Therefore, the user has to be able to capture the relationship by annotating the linking word in the same way as with concepts. To complete a relationship it is necessary to provide the "from" and "to" concepts together with the lin
+![Screenshot 2022-09-05 at 16 45 00](https://user-images.githubusercontent.com/31988855/188475090-81ddec5e-1813-4808-a571-5bea4845fd7b.png)
+king word.
 
 Figure. Creation of a relationship with Concept&Go.
  
@@ -72,12 +89,22 @@ Figure. Creation of a relationship with Concept&Go.
 Export to Cmap Cloud
 After capturing the map elements that are relevant for the student, the student has to export the annotated content as a concept map to review the result. Concept&Go provides the option to export a concept map and the created annotations to a CmapCloud account. For that, the student has to provide his/her CmapCloud user credentials to associate the tool with the CmapCloud account. Once the association is done, students are able to export the concept map. You can export the concept map by two ways. If you click the first option of the toolset, you can download all the files of the concept map and upload them then manually to your CmapTools. Instead, if you select the second button all the files (except the one on the map (.cxl)) are exported automatically to the Cmap Cloud account. The cxl file is downloaded in the browser and has to be uploaded manually in the corresponding folder of Cmap Cloud. For both options, you have the chance to export the concept map with the Concept&Go generated URL or with the Hypothes.is generated ones.
 
-The concept map is exported in a folder that is automatically generated in the CmapCloud home folder with the name of the concept map and its version. The folder contains the file that represents the concept map and the web annotation resources (URLs) that are referenced within the concept map (Fig.7).
+![Screenshot 2022-09-05 at 16 45 11](https://user-images.githubusercontent.com/31988855/188475123-99977e99-0147-4217-96b9-36f022cd4645.png)
+
+
+The concept map is exported in a folder that is automatically generated in the CmapCloud home folder with the name of the concept map and its version. The folder contains the file that represents the concept map and the web annotation resources (URLs) that are referenced within the concept map.
+
+![Screenshot 2022-09-05 at 16 45 22](https://user-images.githubusercontent.com/31988855/188475173-de28140d-7144-4ba0-9f75-e6750fcf1a75.png)
+
 
 Figure. Resources exported from Concept&Go to Cmap Cloud & Depicted Concept map.
 The concept mapping task is finished with the revision of the concept map, it consists of reorganizing the map elements and reviewing the map content before sharing it with the instructor or teacher.
  
-Go back to the annotation space
+**Go back to the annotation space**
  
-By supporting annotations as URLs rather than mere text, it is possible to navigate back to the reading material.  Next figure shows the case for ‘organisms’. Concepts are now displayed together with their annotation counterparts. Click on the annotation icon (), for opening the annotations in subsequent browser tabs  (see Fig. 2.3). Students can then go back to the reading sources where the annotation appears, check back their annotations, update as appropriate, and when convenient, move back to see the whole picture again in CmapCloud
+By supporting annotations as URLs rather than mere text, it is possible to navigate back to the reading material.  The next figure shows the case for ‘organisms’. Concepts are now displayed together with their annotation counterparts. Click on the annotation icon (), for opening the annotations in subsequent browser tabs  (see Fig. 2.3). Students can then go back to the reading sources where the annotation appears, check back their annotations, update as appropriate, and when convenient, move back to see the whole picture again in CmapCloud.
+
+![Screenshot 2022-09-05 at 16 45 35](https://user-images.githubusercontent.com/31988855/188475243-69749dad-db0c-4b8a-b8b2-7b962a63cdd0.png)
+
+
  
