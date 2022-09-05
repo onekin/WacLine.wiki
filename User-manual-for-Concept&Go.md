@@ -46,6 +46,9 @@ First of all, Concept&Go by itself does not support all the functionality requir
 On the one hand, Hypothes.is is used as persistent storage to allow users to save and retrieve created annotations when necessary. It is a widely-used annotation server that requires users to have an account in Hypothes.is to be able to store annotations there. If you are not registered in Hypothes.is, you will need to create an account at the following link: https://web.hypothes.is/
 
 On the other hand, if Concept&Go also uses CmapCloud (the cloud service of CmapTools) to depict the concepts and relationships gathered during the map construction to visualize them as a concept map with the annotations that support the trace of the map element. In this case you will need a CmapCloud account that can be created in the following link: https://cmapcloud.ihmc.us/login.html
+
+<img width="485" alt="Screenshot 2022-09-05 at 16 41 22" src="https://user-images.githubusercontent.com/31988855/188474045-4e42bad8-550f-4582-b913-f3a8c55bd724.png">
+
 # How to use it
 
 The map construction is carried out with Concept&Go, which allows to annotate the content of the different types of resources. Then, the results are exported to Cmap Cloud to visualize and edit them in a map editor.
