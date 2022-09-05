@@ -7,6 +7,7 @@ The first step to start using Concept&Go is to install it from the Chrome Web St
 **SETTING UP CONCEPT&GO**
 
 **Access to local files**
+
 Once you have installed Concept&Go, you will find the web extension icon in the right part at the top of the toolbar. We recommend pining it in the toolbar to facilitate the use of the tool.
 
 ![Screenshot 2022-09-05 at 16 23 01](https://user-images.githubusercontent.com/31988855/188472900-ce49ec6a-9687-4224-93cd-94a633733d92.png)
@@ -60,6 +61,7 @@ A concept map assessment is composed of two parts: (a) a concept mapping task, a
 Concept&Go is designed for following the Concept Map Construction Method defined by Novak & Gowin. As it is stated in the construction process, the first step is to define the focus question or topic of the new concept map.
 
 **Create the concept map and set the focus question**
+
 If it is the first time that you use Concept&Go, automatically the tool will ask you about the name of the new concept map when you activate it in a browser tab. On the other hand, if you have already used Concept&Go, you can create a new concept map clicking in the arrow displayed next to the concept map name and selecting the option of “Create concept map”.
 
 ![Screenshot 2022-09-05 at 16 43 55](https://user-images.githubusercontent.com/31988855/188474856-00ad4891-353f-4066-a1c3-1cf7fe1ecbb4.png)
@@ -85,8 +87,8 @@ king word.
 
 Figure. Creation of a relationship with Concept&Go.
  
- 
-Export to Cmap Cloud
+**Export to Cmap Cloud**
+
 After capturing the map elements that are relevant for the student, the student has to export the annotated content as a concept map to review the result. Concept&Go provides the option to export a concept map and the created annotations to a CmapCloud account. For that, the student has to provide his/her CmapCloud user credentials to associate the tool with the CmapCloud account. Once the association is done, students are able to export the concept map. You can export the concept map by two ways. If you click the first option of the toolset, you can download all the files of the concept map and upload them then manually to your CmapTools. Instead, if you select the second button all the files (except the one on the map (.cxl)) are exported automatically to the Cmap Cloud account. The cxl file is downloaded in the browser and has to be uploaded manually in the corresponding folder of Cmap Cloud. For both options, you have the chance to export the concept map with the Concept&Go generated URL or with the Hypothes.is generated ones.
 
 ![Screenshot 2022-09-05 at 16 45 11](https://user-images.githubusercontent.com/31988855/188475123-99977e99-0147-4217-96b9-36f022cd4645.png)
@@ -95,7 +97,6 @@ After capturing the map elements that are relevant for the student, the student 
 The concept map is exported in a folder that is automatically generated in the CmapCloud home folder with the name of the concept map and its version. The folder contains the file that represents the concept map and the web annotation resources (URLs) that are referenced within the concept map.
 
 ![Screenshot 2022-09-05 at 16 45 22](https://user-images.githubusercontent.com/31988855/188475173-de28140d-7144-4ba0-9f75-e6750fcf1a75.png)
-
 
 Figure. Resources exported from Concept&Go to Cmap Cloud & Depicted Concept map.
 The concept mapping task is finished with the revision of the concept map, it consists of reorganizing the map elements and reviewing the map content before sharing it with the instructor or teacher.
