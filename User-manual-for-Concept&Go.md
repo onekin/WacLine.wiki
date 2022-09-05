@@ -2,23 +2,37 @@
 
 The first step to start using Concept&Go is to install it from the Chrome Web Store. You can search the web extension by its name in the Chrome Web Store or access it from this link: https://chrome.google.com/webstore/detail/conceptgo/oacbaceaekfkgeegdfknnhnjdghaokpa?hl=es
 
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/188472732-8b3e1d59-28cf-4555-a8ff-4c646d5336de.png)
 
 **SETTING UP CONCEPT&GO**
 
 **Access to local files**
 Once you have installed Concept&Go, you will find the web extension icon in the right part at the top of the toolbar. We recommend pining it in the toolbar to facilitate the use of the tool.
 
+![Screenshot 2022-09-05 at 16 23 01](https://user-images.githubusercontent.com/31988855/188472900-ce49ec6a-9687-4224-93cd-94a633733d92.png)
+
 The next step is to prepare the setup to prepare the application before using it. First, in the “Manage extension” menu you have to activate the permission to allow access to local files.
 
+![Screenshot 2022-09-05 at 16 23 13](https://user-images.githubusercontent.com/31988855/188472979-eeff314f-08b7-41d0-b324-2ff833eec036.png)
+
 In order to do that, you have to activate the “Allow access to file URLs” option.
+
+![Screenshot 2022-09-05 at 16 23 23](https://user-images.githubusercontent.com/31988855/188473227-b89d284d-e853-499a-89f7-b29eea011873.png)
+
 
 **Hypothes.is and Cmap cloud user configuration.**
 
 The next step is to configure your Hypothes.is and CmapCloud accounts to be able to annotate and export your concepts and relationships. In this case, you have to open the “Options” menu.
 
+![Screenshot 2022-09-05 at 16 23 35](https://user-images.githubusercontent.com/31988855/188473270-efd374ab-345b-4c0e-a802-309f199753e5.png)
+
 In the following page, first, you have to Log in to your Hypothes.is account and authorize access to it. Then, in the next box, you have to provide the credentials to set up your Cmap Cloud account and click the “Validate account” button.
 
+![Screenshot 2022-09-05 at 16 23 45](https://user-images.githubusercontent.com/31988855/188473290-e703f51b-b3c3-408d-ad1b-162c9f217c8d.png)
+
 Once both configurations have been properly set up, the page will show you that you are logged in to both services.
+
+![Screenshot 2022-09-05 at 16 23 57](https://user-images.githubusercontent.com/31988855/188473407-59b9b560-20ec-42fb-9043-8aa480495a9d.png)
 
 You can change your credentials whenever you like in the same menu by clicking the “Log out” and “Change user credentials” options.
 
