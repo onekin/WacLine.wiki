@@ -8,7 +8,7 @@ One of the main premises of this work is that in ill-structured domains, the con
 
 The main hypothesis is that concept mapping can be rephrased as an annotation activity. Rather than leaving learners alone in the process of drawing maps out of their recalls, annotations provide the digital trace to ground the concept mapping. The benefits are twofold. First, annotations provide physical support for the reading material. If the annotation process takes place on the web, the annotation becomes `web annotation', and therefore, a web resource that is addressable by an URL. Second, annotations provide the link between the reading material and the concept map, so that stakeholders can have a deeper insight into concept mappers' misconception that does not stop at the concept map but the ground reading that root the misconception.
 
-**USER MANUAL CONCEPT&GO**
+# USER MANUAL CONCEPT&GO
 
 Concept&Go is a web annotation tool aimed at concept mapping. A concept map is a diagram or graphical tool that visually represents relationships between concepts and ideas. When the reading material (PDF or Web content) is opened in a browser tab,  Concept&Go can be activated with a single click. This causes a sidebar to show up on the left part of the document. This sidebar contains the concepts collected so far (see Fig. 2.1). 
 
