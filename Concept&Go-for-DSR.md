@@ -18,7 +18,7 @@ Compared with other Web tools (e.g., Diigo), Concept&Go does not stop at highlig
 
 The first step to start using Concept&Go is to install it from the Chrome Web Store. You can search the web extension by its name in the Chrome Web Store or access it from this link: https://chrome.google.com/webstore/detail/conceptgo/oacbaceaekfkgeegdfknnhnjdghaokpa?hl=es
 
-![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212853007-c169ae7c-a0e9-44fc-b186-4dbd65e7051f.png)
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/188472732-8b3e1d59-28cf-4555-a8ff-4c646d5336de.png)
 
 **SETTING UP CONCEPT&GO**
 
