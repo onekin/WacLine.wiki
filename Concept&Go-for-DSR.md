@@ -63,22 +63,30 @@ On the other hand, if Concept&Go also uses CmapCloud (the cloud service of CmapT
 
 # How to use it
 
-The map construction starts with the supervisor defining the focus question that has to be addressed by the students with the provision of a set of meta-concepts that will guide the student during concept mapping. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts. On these premises, the form for the focus question in CmapTool’s is being reinterpreted. Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (see the following figure).
+The map construction starts with the supervisor creating a cmap in CmapCloud and defining the focus question that has to be addressed by the students with the provision of a set of meta-concepts that will guide the student during concept mapping. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts. On these premises, the form for the focus question in CmapTool’s is being reinterpreted. Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (see the following figure).
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212865685-76e506ca-a55a-431f-b8f5-2f015d1d09ad.png)
 
-From these keywords, Concept&Go generates a dedicated color-coded highlighter. Differences are three-fold (see Fig.1). In the Cmap, meta-concepts are displayed as concept-map legends (steps (2), (4), and (5)). In the highlighter, color coding is used to denote meta-concepts (3). In the highlight object, a property keeps the associated meta-concept.
+Then, the student can start the activity by (1) exporting the supervisor provided Cmap and (2) importing it in Concept&Go:
+
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212875800-12c50719-2b1b-4595-ae00-8d690f71e091.png)
+
+From the specified keywords, Concept&Go generates a dedicated color-coded highlighter. In the highlighter, color coding is used to denote meta-concepts (3). In the highlight object, a property keeps the associated meta-concept.
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212865452-cf3bb7ee-4760-4509-a519-82a28297ca7d.png)
 
+Now, the student locates excerpts that sustain these concepts. The student can highlight text from the reading visor that displays the research article and create concepts based on the meta-concepts. By underlining a text excerpt and clicking one of the meta-concepts buttons a new window is opened to create a new concept. The figure shows the case for Background assessment:
 
-\item The cycle starts with a \textit{Cmap}. The student might (or might not) populate the canvas with some out-of-the-blue concepts. Besides the focus question, the student starts with three concepts \textit{Background assessment, Motivation loss} and \textit{Lack of feedback};
-\item Next, the student  moves to the reading visor to display a research article. \textit{Concept\&Go}  generates a highlighter where codes are obtained from the concepts of the companion \textit{Cmap}. Now, the student locates excerpts that sustain these concepts. The figure shows the case for \textit{Background assessment};
-\item In addition, new codes  can be created at  reading time: the student creates concept \textit{Lack of tools} based on the highlighted excerpt;
-\item After some reading, the student returns to \textit{CmapTools}. On loading the \textit{Cmap},  \textit{Concept\&Go} retrieves codes, relation annotations, and highlights that are turned into concepts, relationships, and resources, respectively. During the supervisory meeting, this concept map can be changed;
-\item Click on a resource to go back to the reading material, specifically, at the point where the excerpt is placed. Notice\textit{ Lack of tools }at the bottom of the highlighter
-\end{enumerate}
- \textit{Concept\&Go}  turns the \textit{CmapTools} canvas into an index of the student's bibliography. This use of concept maps as navigational tools to existing material is reported in the literature \cite{amadieu2014concept}.
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212879113-d75eadb1-0385-4683-af47-f5d67718ec21.png)
+
+After some reading, the student returns to CmapTools. On loading the Cmap, Concept&Go retrieves codes, relation annotations, and highlights that are turned into concepts, relationships, and resources, respectively. During the supervisory meeting, this concept map can be changed;
+
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212879113-d75eadb1-0385-4683-af47-f5d67718ec21.png)
+
+Concept&Go  turns the CmapTools canvas into an index of the student's bibliography. This use of concept maps as navigational tools to existing material is reported in the literature. Click on a resource to go back to the reading material, specifically, at the point where the excerpt is placed. Notice 'Lack of tools' at the bottom of the highlighter.
+
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212887674-2f14d456-c812-42d4-a178-26d915d3bde3.png)
+
 
 Intervention. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts.
 On these premises, the form for the focus question in CmapTool’s is being reinterpreted (see Fig. 1). Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (step (1)). These meta-concepts are up to the supervisor. From these keywords, Concept&Go generates a dedicated color-coded highlighter. Differences are three-fold (see Fig.1). In the Cmap, meta-concepts are displayed as concept-map legends (steps (2), (4), and (5)). In the highlighter, color coding is used to denote meta-concepts (3). In the highlight object, a property keeps the associated meta-concept.
