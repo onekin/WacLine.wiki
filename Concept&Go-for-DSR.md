@@ -63,6 +63,8 @@ On the other hand, if Concept&Go also uses CmapCloud (the cloud service of CmapT
 
 # How to use it
 
+**Create the concept map and set the focus question**
+
 The map construction starts with the supervisor creating a cmap in CmapCloud and defining the focus question that has to be addressed by the students with the provision of a set of meta-concepts that will guide the student during concept mapping. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts. On these premises, the form for the focus question in CmapTool’s is being reinterpreted. Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (see the following figure).
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212865685-76e506ca-a55a-431f-b8f5-2f015d1d09ad.png)
@@ -75,23 +77,35 @@ From the specified keywords, Concept&Go generates a dedicated color-coded highli
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212865452-cf3bb7ee-4760-4509-a519-82a28297ca7d.png)
 
+**Identify concepts**
+
 Now, the student locates excerpts that sustain these concepts. The student can highlight text from the reading visor that displays the research article and create concepts based on the meta-concepts. By underlining a text excerpt and clicking one of the meta-concepts buttons a new window is opened to create a new concept. The figure shows the case for Background assessment:
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212879113-d75eadb1-0385-4683-af47-f5d67718ec21.png)
 
+**Create relationships**
+
+The next step is to create the relationships between concepts. Relationships are made up of two concepts that are linked by a linking word. As well as with concepts, users can find concept-link-concept triples propositions in reading materials. These relationships can be found written explicitly, implicitly or in a table form. Therefore, the user has to be able to capture the relationship by annotating the linking word in the same way as with concepts. To complete a relationship it is necessary to provide the "from" and "to" concepts together with the lin
+![Screenshot 2022-09-05 at 16 45 00](https://user-images.githubusercontent.com/31988855/188475090-81ddec5e-1813-4808-a571-5bea4845fd7b.png)
+
+**Export to Cmap Cloud**
+
 After some reading, the student returns to CmapTools. On loading the Cmap, Concept&Go retrieves codes, relation annotations, and highlights that are turned into concepts, relationships, and resources, respectively. During the supervisory meeting, this concept map can be changed;
+
+After capturing the map elements that are relevant for the student, the student has to export the annotated content as a concept map to review the result. Concept&Go provides the option to export a concept map and the created annotations to a CmapCloud account. For that, the student has to provide his/her CmapCloud user credentials to associate the tool with the CmapCloud account. Once the association is done, students are able to export the concept map. You can export the concept map by two ways. If you click the first option of the toolset, you can download all the files of the concept map and upload them then manually to your CmapTools. Instead, if you select the second button all the files (except the one on the map (.cxl)) are exported automatically to the Cmap Cloud account. The cxl file is downloaded in the browser and has to be uploaded manually in the corresponding folder of Cmap Cloud. For both options, you have the chance to export the concept map with the Concept&Go generated URL or with the Hypothes.is generated ones.
+
+![Screenshot 2022-09-05 at 16 45 11](https://user-images.githubusercontent.com/31988855/188475123-99977e99-0147-4217-96b9-36f022cd4645.png)
+
+The concept map is exported in a folder that is automatically generated in the CmapCloud home folder with the name of the concept map and its version. The folder contains the file that represents the concept map and the web annotation resources (URLs) that are referenced within the concept map.
+
+![Screenshot 2022-09-05 at 16 45 22](https://user-images.githubusercontent.com/31988855/188475173-de28140d-7144-4ba0-9f75-e6750fcf1a75.png)
 
 Concept&Go  turns the CmapTools canvas into an index of the student's bibliography. This use of concept maps as navigational tools to existing material is reported in the literature. Click on a resource to go back to the reading material, specifically, at the point where the excerpt is placed. Notice 'Lack of tools' at the bottom of the highlighter.
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212887674-2f14d456-c812-42d4-a178-26d915d3bde3.png)
 
-Intervention. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts.
-On these premises, the form for the focus question in CmapTool’s is being reinterpreted (see Fig. 1). Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (step (1)). These meta-concepts are up to the supervisor. From these keywords, Concept&Go generates a dedicated color-coded highlighter. Differences are three-fold (see Fig.1). In the Cmap, meta-concepts are displayed as concept-map legends (steps (2), (4), and (5)). In the highlighter, color coding is used to denote meta-concepts (3). In the highlight object, a property keeps the associated meta-concept.
-
 A concept map assessment is composed of two parts: (a) a concept mapping task, and (b) concept map evaluation. The concept mapping task is defined by those procedures that result in the construction of a concept map representing a student's knowledge. When Concept&Go web browser extension is activated, this tool extends and tailors the web browser interface with the aim of providing additional functionality over the reading resource that must be read by the student.
 Concept&Go is designed for following the Concept Map Construction Method defined by Novak & Gowin. As it is stated in the construction process, the first step is to define the focus question or topic of the new concept map.
-
-**Create the concept map and set the focus question**
 
 If it is the first time that you use Concept&Go, automatically the tool will ask you about the name of the new concept map when you activate it in a browser tab. On the other hand, if you have already used Concept&Go, you can create a new concept map clicking in the arrow displayed next to the concept map name and selecting the option of “Create concept map”.
 
@@ -101,35 +115,13 @@ Figure. UI for establishing the focus question & the Sidebar after creating the 
 
 Once the topic is defined, the topic concept is established as the root node of the concept map and it will be displayed as a button in the sidebar that will appear on the right side of the web browser. This sidebar contains the concepts in the form of buttons and also the required tools for elaborating the concept map: a button for creating concepts and another for creating relationships.
 
-**Identify concepts**
+
 
 The next step is to identify and list the most important concepts. When the student identifies a new possible concept during the reading process, he/she has to select the concept in the document she/he reads to understand the problem domain and click the create new concept button. Once the concept is created, an annotation is created over the selected text and also a new button is added in the sidebar in order to annotate more evidence of the concept.
 
 ![Screenshot 2022-09-05 at 16 44 44](https://user-images.githubusercontent.com/31988855/188475029-61f87ddb-84e1-4808-9bd9-d0f026528ef6.png)
-
-
-Figure. Annotations over the reading material that support the extracted concepts.
-
-**Create relationships**
-
-The next step is to create the relationships between concepts. Relationships are made up of two concepts that are linked by a linking word. As well as with concepts, users can find concept-link-concept triples propositions in reading materials. These relationships can be found written explicitly, implicitly or in a table form. Therefore, the user has to be able to capture the relationship by annotating the linking word in the same way as with concepts. To complete a relationship it is necessary to provide the "from" and "to" concepts together with the lin
-![Screenshot 2022-09-05 at 16 45 00](https://user-images.githubusercontent.com/31988855/188475090-81ddec5e-1813-4808-a571-5bea4845fd7b.png)
-king word.
-
-Figure. Creation of a relationship with Concept&Go.
- 
-**Export to Cmap Cloud**
-
-After capturing the map elements that are relevant for the student, the student has to export the annotated content as a concept map to review the result. Concept&Go provides the option to export a concept map and the created annotations to a CmapCloud account. For that, the student has to provide his/her CmapCloud user credentials to associate the tool with the CmapCloud account. Once the association is done, students are able to export the concept map. You can export the concept map by two ways. If you click the first option of the toolset, you can download all the files of the concept map and upload them then manually to your CmapTools. Instead, if you select the second button all the files (except the one on the map (.cxl)) are exported automatically to the Cmap Cloud account. The cxl file is downloaded in the browser and has to be uploaded manually in the corresponding folder of Cmap Cloud. For both options, you have the chance to export the concept map with the Concept&Go generated URL or with the Hypothes.is generated ones.
-
-![Screenshot 2022-09-05 at 16 45 11](https://user-images.githubusercontent.com/31988855/188475123-99977e99-0147-4217-96b9-36f022cd4645.png)
-
-
-The concept map is exported in a folder that is automatically generated in the CmapCloud home folder with the name of the concept map and its version. The folder contains the file that represents the concept map and the web annotation resources (URLs) that are referenced within the concept map.
-
-![Screenshot 2022-09-05 at 16 45 22](https://user-images.githubusercontent.com/31988855/188475173-de28140d-7144-4ba0-9f75-e6750fcf1a75.png)
-
 Figure. Resources exported from Concept&Go to Cmap Cloud & Depicted Concept map.
+
 The concept mapping task is finished with the revision of the concept map, it consists of reorganizing the map elements and reviewing the map content before sharing it with the instructor or teacher.
  
 **Go back to the annotation space**
