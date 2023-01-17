@@ -15,7 +15,7 @@ Concept&Go is a web annotation tool aimed at concept mapping. A concept map is a
 
 The first step to start using Concept&Go is to install it from the Chrome Web Store. You can search the web extension by its name in the Chrome Web Store or access it from this link: https://chrome.google.com/webstore/detail/conceptgo/oacbaceaekfkgeegdfknnhnjdghaokpa?hl=es
 
-![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/188472732-8b3e1d59-28cf-4555-a8ff-4c646d5336de.png)
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/188472732-8b3e1d59-28cf-4555-a8ff-4c646d5336de.png)
 
 **SETTING UP CONCEPT&GO**
 
