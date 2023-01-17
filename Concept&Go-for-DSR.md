@@ -53,9 +53,7 @@ You can change your credentials whenever you like in the same menu by clicking t
 Once completed the setup, you are ready to enjoy Concept&Go. See the user manual to learn how to use it.
 
 # Requirements
-In order to use Concept&Go you will need the following requirements.
-
-First of all, Concept&Go by itself does not support all the functionality required. It works together with two other applications for completing the whole concept map assessment.
+In order to use Concept&Go you will need the following requirements. First of all, Concept&Go by itself does not support all the functionality required. It works together with two other applications for completing the whole concept map assessment.
 
 On the one hand, Hypothes.is is used as persistent storage to allow users to save and retrieve created annotations when necessary. It is a widely-used annotation server that requires users to have an account in Hypothes.is to be able to store annotations there. If you are not registered in Hypothes.is, you will need to create an account at the following link: https://web.hypothes.is/
 
