@@ -81,12 +81,9 @@ Now, the student locates excerpts that sustain these concepts. The student can h
 
 After some reading, the student returns to CmapTools. On loading the Cmap, Concept&Go retrieves codes, relation annotations, and highlights that are turned into concepts, relationships, and resources, respectively. During the supervisory meeting, this concept map can be changed;
 
-![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212879113-d75eadb1-0385-4683-af47-f5d67718ec21.png)
-
 Concept&Go  turns the CmapTools canvas into an index of the student's bibliography. This use of concept maps as navigational tools to existing material is reported in the literature. Click on a resource to go back to the reading material, specifically, at the point where the excerpt is placed. Notice 'Lack of tools' at the bottom of the highlighter.
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212887674-2f14d456-c812-42d4-a178-26d915d3bde3.png)
-
 
 Intervention. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts.
 On these premises, the form for the focus question in CmapTool’s is being reinterpreted (see Fig. 1). Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (step (1)). These meta-concepts are up to the supervisor. From these keywords, Concept&Go generates a dedicated color-coded highlighter. Differences are three-fold (see Fig.1). In the Cmap, meta-concepts are displayed as concept-map legends (steps (2), (4), and (5)). In the highlighter, color coding is used to denote meta-concepts (3). In the highlight object, a property keeps the associated meta-concept.
