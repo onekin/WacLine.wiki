@@ -63,9 +63,9 @@ On the other hand, if Concept&Go also uses CmapCloud (the cloud service of CmapT
 
 # How to use it
 
-The map construction is carried out with Concept&Go, which allows to annotate the content of the different types of resources. Then, the results are exported to Cmap Cloud to visualize and edit them in a map editor.
+The map construction starts with the supervisor defining the focus question that has to be addressed by the students with the provision of a set of meta-concepts that will guide the student during concept mapping. When it comes to concept mapping, the focus question is meant to provide ‘a clearly defined goal for reading’ . However, our experience is that this falls short. As an example, consider the question ‘To what extent is student-supervisor communication problematic in DSR doctoral studies?’. Our experience is that this question may still be too open, risking cognitive overload. To fight this back, supervisors can set up a list of ‘meta-concepts’ that help structure the answer to the focus question. Back to our sample question, this question’s narrative can be articulated through meta-concepts such as ‘cause’, ‘consequence, or ‘evidence’, and in doing so, it guides the gathering of new concepts. On these premises, the form for the focus question in CmapTool’s is being reinterpreted. Specifically, Concept&Go resorts to the keyword entry to hold the meta-concepts (see the following figure).
 
-![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/188474730-68589f78-40d1-4a15-b7c2-c2ed31573406.png)
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212864145-118dfb43-10ff-4671-91ed-527ae1338651.png)
 
 \item The cycle starts with a \textit{Cmap}. The student might (or might not) populate the canvas with some out-of-the-blue concepts. Besides the focus question, the student starts with three concepts \textit{Background assessment, Motivation loss} and \textit{Lack of feedback};
 \item Next, the student  moves to the reading visor to display a research article. \textit{Concept\&Go}  generates a highlighter where codes are obtained from the concepts of the companion \textit{Cmap}. Now, the student locates excerpts that sustain these concepts. The figure shows the case for \textit{Background assessment};
