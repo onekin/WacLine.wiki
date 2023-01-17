@@ -72,6 +72,13 @@ The map construction is carried out with Concept&Go, which allows to annotate th
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/188474730-68589f78-40d1-4a15-b7c2-c2ed31573406.png)
 
+\item The cycle starts with a \textit{Cmap}. The student might (or might not) populate the canvas with some out-of-the-blue concepts. Besides the focus question, the student starts with three concepts \textit{Background assessment, Motivation loss} and \textit{Lack of feedback};
+\item Next, the student  moves to the reading visor to display a research article. \textit{Concept\&Go}  generates a highlighter where codes are obtained from the concepts of the companion \textit{Cmap}. Now, the student locates excerpts that sustain these concepts. The figure shows the case for \textit{Background assessment};
+\item In addition, new codes  can be created at  reading time: the student creates concept \textit{Lack of tools} based on the highlighted excerpt;
+\item After some reading, the student returns to \textit{CmapTools}. On loading the \textit{Cmap},  \textit{Concept\&Go} retrieves codes, relation annotations, and highlights that are turned into concepts, relationships, and resources, respectively. During the supervisory meeting, this concept map can be changed;
+\item Click on a resource to go back to the reading material, specifically, at the point where the excerpt is placed. Notice\textit{ Lack of tools }at the bottom of the highlighter
+\end{enumerate}
+ \textit{Concept\&Go}  turns the \textit{CmapTools} canvas into an index of the student's bibliography. This use of concept maps as navigational tools to existing material is reported in the literature \cite{amadieu2014concept}.
 
 A concept map assessment is composed of two parts: (a) a concept mapping task, and (b) concept map evaluation. The concept mapping task is defined by those procedures that result in the construction of a concept map representing a student's knowledge. When Concept&Go web browser extension is activated, this tool extends and tailors the web browser interface with the aim of providing additional functionality over the reading resource that must be read by the student.
 Concept&Go is designed for following the Concept Map Construction Method defined by Novak & Gowin. As it is stated in the construction process, the first step is to define the focus question or topic of the new concept map.
