@@ -67,6 +67,11 @@ The map construction starts with the supervisor defining the focus question that
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212864145-118dfb43-10ff-4671-91ed-527ae1338651.png)
 
+From these keywords, Concept&Go generates a dedicated color-coded highlighter. Differences are three-fold (see Fig.1). In the Cmap, meta-concepts are displayed as concept-map legends (steps (2), (4), and (5)). In the highlighter, color coding is used to denote meta-concepts (3). In the highlight object, a property keeps the associated meta-concept.
+
+![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212865452-cf3bb7ee-4760-4509-a519-82a28297ca7d.png)
+
+
 \item The cycle starts with a \textit{Cmap}. The student might (or might not) populate the canvas with some out-of-the-blue concepts. Besides the focus question, the student starts with three concepts \textit{Background assessment, Motivation loss} and \textit{Lack of feedback};
 \item Next, the student  moves to the reading visor to display a research article. \textit{Concept\&Go}  generates a highlighter where codes are obtained from the concepts of the companion \textit{Cmap}. Now, the student locates excerpts that sustain these concepts. The figure shows the case for \textit{Background assessment};
 \item In addition, new codes  can be created at  reading time: the student creates concept \textit{Lack of tools} based on the highlighted excerpt;
